@@ -1,15 +1,25 @@
 # Python-30-Days-Portfolio
 
-## 30 Days Python Challenge
+## 30 Days Self-Paced Python Challenge
 
-โครงการฝึกเขียนโปรแกรม Python และบันทึกผลงานการเรียนรู้
+**Daily Practice Log - Self-Learning Journey**
 
-### Day 01 - BMI Calculator
+A 30-day challenge to learn and practice Python, starting from basic fundamentals to structured programming.
 
-โปรแกรมคำนวณดัชนีมวลกาย (BMI) ด้วยภาษา Python
+## Contribution Activity (Day 1 / 30)
 
-**ภาพผลงาน Day 01**
+| Day | Date | Activity | Status |
+|---|---|---|---|
+| 01 | 02/01/2027 | BMI Calculator | Completed |
+| 02–30 | — | Upcoming Activities | Pending |
+
+## Day 01 - BMI Calculator
+
+**Activity:** Develop a BMI Calculator using Python.
+
+**Program:** `day01_bmi.py`
+
+**Evidence of Work:**
 
 ![Day 01 BMI Calculator](day01.png)
 
-**ไฟล์โปรแกรม:** `day01_bmi.py`
